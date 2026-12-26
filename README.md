@@ -1,9 +1,9 @@
-# Notifyhub
+# NotifyHub
 
 A service that other apps call to send emails reliably.
 
 ## Stack
-PostgreSQL, Expres + TypeScript, React, Node, Docker, Redis, Github Actions, AWS
+PostgreSQL, Express + TypeScript, React, Node, Docker, Redis, GitHub Actions, AWS
 
 ```
 notifyhub/
