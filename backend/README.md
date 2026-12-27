@@ -25,10 +25,10 @@ Requires Node.js and npm. Run all commands from the 'backend/' folder.
 
 ### Run the compiled version 
 
-    ```bash 
-    npm run build 
-    npm start 
-    ```
+```bash 
+npm run build 
+npm start 
+```
 
 ## Settings
 
@@ -41,5 +41,3 @@ The server does not read `.env` files yet. To use another port in Git Bash:
 ```bash
 PORT=4000 npm run dev
 ```
-
-
