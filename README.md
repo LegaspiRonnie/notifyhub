@@ -13,7 +13,7 @@ notifyhub/
 
 ## Local services
 
-Requires Docker Desktop. Run all commands fromt he repo root.
+Requires Docker Desktop. Run all commands from the repo root.
 
 1. Create your `.env` file, then change the password in it:
     ```bash
